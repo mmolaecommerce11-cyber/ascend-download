@@ -27,5 +27,19 @@ h1{font-size:clamp(46px,6.2vw,86px);line-height:1.02;letter-spacing:-.058em;marg
 <li>Keep Play Protect on. If Android blocks installation or reports a conflict, keep your current app and contact support.</li></ol>
 <p>This beta is distributed outside Google Play. Return here for updates. Export your records before switching versions.</p>
 <details><summary>Verify the download</summary><p>Ascend-30.apk · SHA-256</p><code>14FF4E7F2FC53EED3BBADE364A22816BD82801D03D14081F18CD2FE73D001740</code></details></section></main>
-<footer><span>Ascend by Wiseman Mmola</span><a href="https://ascend-growth-help.softbroth256.chatgpt.site/">Privacy</a><a href="mailto:ascendgrowth.support@gmail.com">Support</a></footer></body></html>
+<p class="meta" style="width:90%;max-width:1160px;margin:0 auto 24px">We count page views and download clicks by day, broad source and device type using Supabase. No tracking cookies. Your browser’s Do Not Track or Global Privacy Control setting opts you out.</p>
+<footer><span>Ascend by Wiseman Mmola</span><a href="https://ascend-growth-help.softbroth256.chatgpt.site/">Privacy</a><a href="mailto:ascendgrowth.support@gmail.com">Support</a></footer><script>
+(()=>{
+ if(location.origin!=='https://mmolaecommerce11-cyber.github.io'||navigator.globalPrivacyControl||navigator.doNotTrack==='1')return;
+ const tag=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase();
+ const host=document.referrer?new URL(document.referrer).hostname:'';
+ const sources={WhatsApp:['whatsapp.com','wa.me'],Instagram:['instagram.com'],Facebook:['facebook.com','fb.com'],YouTube:['youtube.com','youtu.be'],TikTok:['tiktok.com'],Search:['google.com','google.co.za','bing.com','duckduckgo.com']};
+ const channel=Object.keys(sources).find(k=>k.toLowerCase()===tag)||Object.keys(sources).find(k=>sources[k].some(d=>host===d||host.endsWith('.'+d)))||(host||tag?'Other':'Direct');
+ const platform=/android/i.test(navigator.userAgent)?'Android':/iPhone|iPad|iPod/i.test(navigator.userAgent)?'iOS':'Other';
+ function count(kind){fetch('https://krnkzqnlbpqqxldzrzeu.supabase.co/rest/v1/rpc/ascend_web_event',{method:'POST',headers:{apikey:'sb_publishable__IyvtYkW0HwX8NkwKhOw1g_C-QpiEM1','Content-Type':'application/json'},referrerPolicy:'no-referrer',credentials:'omit',keepalive:true,body:JSON.stringify({kind,channel,platform})}).catch(()=>{});}
+ document.querySelector('a.cta').addEventListener('click',()=>count('click'));
+ count('view');
+})();
+</script>
+</body></html>
 
